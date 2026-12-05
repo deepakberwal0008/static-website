@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio and resume website showcasing projects, skills, and experience." />
+  <title>Deepak Berwal — Developer Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Home">
+        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
+        <span class="brand-name">Deepak Berwal</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+          aria-label="Toggle navigation menu"
+        >
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+          <span class="nav-toggle-bar"></span>
+        </button>
+
+        <ul class="nav-list" id="nav-menu">
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button
+        class="theme-toggle"
+        type="button"
+        id="theme-toggle"
+        aria-label="Switch color theme"
+        title="Toggle dark/light theme"
+      >
+        <span class="theme-icon theme-icon-sun" aria-hidden="true">&#9728;</span>
+        <span class="theme-icon theme-icon-moon" aria-hidden="true">&#9790;</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="eyebrow">Software Developer &amp; Builder</p>
+          <h1>Designing fast, accessible, and thoughtful web experiences.</h1>
+          <p class="hero-lead">
+            Hi, I&rsquo;m <strong>Deepak Berwal</strong>. I build clean static sites, web applications,
+            and developer tools with a focus on performance, maintainability, and craft.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">View Projects</a>
+            <a class="btn btn-secondary" href="#contact">Get in Touch</a>
+          </div>
+          <ul class="hero-stats" aria-label="Quick highlights">
+            <li>
+              <span class="stat-value">HTML / CSS / JS</span>
+              <span class="stat-label">Core Web Stack</span>
+            </li>
+            <li>
+              <span class="stat-value">Responsive</span>
+              <span class="stat-label">Mobile-First Design</span>
+            </li>
+            <li>
+              <span class="stat-value">Open Source</span>
+              <span class="stat-label">GitHub Workflows</span>
+            </li>
+          </ul>
+        </div>
+
+        <aside class="hero-card" aria-label="Profile summary">
+          <div class="avatar-ring" aria-hidden="true">DB</div>
+          <h2>Quick Profile</h2>
+          <dl class="profile-meta">
+            <div>
+              <dt>GitHub</dt>
+              <dd>
+                <a href="https://github.com/deepakberwal0008" target="_blank" rel="noopener noreferrer">
+                  @deepakberwal0008
+                </a>
+              </dd>
+            </div>
+            <div>
+              <dt>Focus</dt>
+              <dd>Frontend &amp; Full-Stack Web</dd>
+            </div>
+            <div>
+              <dt>Availability</dt>
+              <dd><span class="status-dot" aria-hidden="true"></span>Open to opportunities</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="about">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">About Me</p>
+          <h2>Background &amp; Technical Skills</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-text">
+            <p>
+              I enjoy turning ideas into reliable, easy-to-use software. From semantic HTML and
+              modern CSS layouts to modular JavaScript and automated deployments, I care deeply
+              about clarity and user experience.
+            </p>
+            <p>
+              Customize this section with your personal story, education, or current focus areas.
+              Everything here runs on zero-dependency static files, ready to host on GitHub Pages.
+            </p>
+          </div>
+
+          <div class="skills-grid" aria-label="Skills">
+            <div class="skill-card">
+              <h3>Frontend</h3>
+              <ul class="tag-list">
+                <li>HTML5</li>
+                <li>CSS3 / Grid</li>
+                <li>JavaScript (ES6+)</li>
+                <li>Accessibility (a11y)</li>
+              </ul>
+            </div>
+            <div class="skill-card">
+              <h3>Tools &amp; Workflow</h3>
+              <ul class="tag-list">
+                <li>Git &amp; GitHub</li>
+                <li>GitHub Actions</li>
+                <li>GitHub Pages</li>
+                <li>Responsive UI</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-header section-header-row">
+          <div>
+            <p class="eyebrow">Portfolio</p>
+            <h2>Selected Projects</h2>
+          </div>
+
+          <div class="filter-group" role="group" aria-label="Filter projects by category">
+            <button class="filter-btn is-active" type="button" data-filter="all">All</button>
+            <button class="filter-btn" type="button" data-filter="web">Web</button>
+            <button class="filter-btn" type="button" data-filter="tools">Tools</button>
+            <button class="filter-btn" type="button" data-filter="ui">UI/UX</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <article class="project-card" data-category="web">
+            <div class="project-top">
+              <span class="project-badge">Web</span>
+              <a
+                class="project-link"
+                href="https://github.com/deepakberwal0008/static-website"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Source &rarr;
+              </a>
+            </div>
+            <h3>Personal Portfolio Website</h3>
+            <p>
+              A lightweight, responsive HTML5/CSS3/JS portfolio template with dark mode, category
+              filtering, and automated GitHub Pages deployment.
+            </p>
+            <ul class="tag-list">
+              <li>HTML5</li>
+              <li>CSS Variables</li>
+              <li>GitHub Actions</li>
+            </ul>
+          </article>
+
+          <article class="project-card" data-category="tools">
+            <div class="project-top">
+              <span class="project-badge">Tools</span>
+              <a
+                class="project-link"
+                href="https://github.com/deepakberwal0008"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Explore &rarr;
+              </a>
+            </div>
+            <h3>Developer Workflow CLI</h3>
+            <p>
+              Automation utilities to scaffold static templates, validate markup, and streamline
+              everyday git and release workflows.
+            </p>
+            <ul class="tag-list">
+              <li>Automation</li>
+              <li>Git</li>
+              <li>CI/CD</li>
+            </ul>
+          </article>
+
+          <article class="project-card" data-category="ui">
+            <div class="project-top">
+              <span class="project-badge">UI/UX</span>
+              <a
+                class="project-link"
+                href="https://github.com/deepakberwal0008"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Explore &rarr;
+              </a>
+            </div>
+            <h3>Accessible Component Kit</h3>
+            <p>
+              Zero-dependency UI patterns featuring keyboard-friendly navigation, high-contrast
+              themes, and fluid grid cards.
+            </p>
+            <ul class="tag-list">
+              <li>ARIA</li>
+              <li>Design System</li>
+              <li>Vanilla JS</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="experience">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Resume</p>
+          <h2>Experience &amp; Education</h2>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline-item">
+            <div class="timeline-date">2025 &ndash; Present</div>
+            <div class="timeline-body">
+              <h3>Software Developer</h3>
+              <p class="timeline-org">Independent / Open Source</p>
+              <p>
+                Building web interfaces, static sites, and developer tooling with modern standards
+                and automated CI/CD pipelines.
+              </p>
+            </div>
+          </li>
+          <li class="timeline-item">
+            <div class="timeline-date">2023 &ndash; 2025</div>
+            <div class="timeline-body">
+              <h3>Web Engineering Projects</h3>
+              <p class="timeline-org">Personal &amp; Collaborative Work</p>
+              <p>
+                Designed responsive layouts, improved Core Web Vitals, and documented clean
+                maintainable codebases.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Let&rsquo;s build something together.</h2>
+          <p class="contact-copy">
+            Have a question, project idea, or opportunity? Send a message using the form or reach
+            out directly on GitHub.
+          </p>
+          <div class="contact-links">
+            <a
+              class="btn btn-secondary"
+              href="https://github.com/deepakberwal0008"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              GitHub Profile
+            </a>
+            <button class="btn btn-ghost" type="button" id="copy-email-btn" data-email="deepakberwal0008@gmail.com">
+              Copy Email Address
+            </button>
+          </div>
+          <p class="copy-feedback" id="copy-feedback" role="status" aria-live="polite"></p>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-field">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name" required />
+          </div>
+          <div class="form-field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+          </div>
+          <div class="form-field">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Tell me about your project..." required></textarea>
+          </div>
+          <button class="btn btn-primary btn-full" type="submit">Send Message</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Deepak Berwal. Built with HTML, CSS &amp; JavaScript.</p>
+      <a href="#top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
